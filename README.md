@@ -48,3 +48,6 @@ Oasis Infobyte – Python Programming Internship
 
 ### Author
 Janvi Patel
+
+## Project Output
+![ BMI Calculator Output ] (./BMI-Calculator.png)
