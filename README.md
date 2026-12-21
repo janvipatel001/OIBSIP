@@ -1,53 +1,26 @@
 # BMI Calculator
 
-## Python Programming Internship – Oasis Infobyte
+## About the Project
+This is a simple BMI (Body Mass Index) Calculator developed using Python as part of the Oasis Infobyte Python Programming Internship.
 
-### Project Description
-This is a simple BMI (Body Mass Index) Calculator developed using Python. It calculates a person's BMI based on their weight and height and displays their health category.
+## Features
+- Takes weight in kilograms.
+- Takes height in centimeters.
+- Calculates BMI.
+- Displays the BMI category.
+- Handles invalid inputs.
 
-### Features
-- Takes weight as input in kilograms.
-- Takes height as input in centimeters.
-- Calculates BMI automatically.
-- Displays BMI up to two decimal places.
-- Shows the BMI category.
+## Technology Used
+- Python 3.14.11
 
-### BMI Categories
-- Underweight: BMI below 18.5
-- Normal Weight: BMI between 18.5 and 24.9
-- Overweight: BMI between 25 and 29.9
-- Obese: BMI 30 or above
+## How to Run
+1. Install Python.
+2. Open the project folder in VS Code.
+3. Run main.py.
+4. Enter your weight and height.
 
-### Technologies Used
-- Python 3
-
-### How to Run
-1. Download or clone this repository.
-2. Open the project folder.
-3. Run the following command in the terminal:
-
-```bash
-python main.py
-```
-
-4. Enter your weight in kilograms.
-5. Enter your height in centimeters.
-6. View your BMI result and category.
-
-### Project Structure
-
-```text
-OIBSIP/
-│
-├── main.py
-└── README.md
-```
-
-### Internship
-Oasis Infobyte – Python Programming Internship
-
-### Author
-Janvi Patel
-
-## Project Output
-![BMI Calculator Output](Screenshot%202026-12-20%20165733.png)
+## BMI Categories
+- Below 18.5: Underweight
+- 18.5 to 24.9: Normal weight
+- 25 to 29.9: Overweight
+- 30 or above: Obese
