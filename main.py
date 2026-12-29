@@ -1,23 +1,32 @@
-import random
+print("================================")
+print("       BMI CALCULATOR")
+print("================================")
 
-print("===== NUMBER GUESSING GAME =====")
+try:
+    weight = float(input("Enter your weight in kg: "))
+    height = float(input("Enter your height in cm: "))
 
-number = random.randint(1, 100)
-attempts = 0
+    if weight <= 0 or height <= 0:
+        print("Please enter valid positive values.")
 
-print("I have selected a number between 1 and 100.")
-
-while True:
-    guess = int(input("Enter your guess: "))
-    attempts += 1
-
-    if guess < number:
-        print("Too low! Try again.")
-    elif guess > number:
-        print("Too high! Try again.")
     else:
-        print("Congratulations! You guessed it!")
-        print("Total attempts:", attempts)
-        break
+        height_in_meters = height / 100
 
-print("Thank you for playing!")
+        bmi = weight / (height_in_meters ** 2)
+
+        print("\nYour BMI is:", round(bmi, 2))
+
+        if bmi < 18.5:
+            print("Category: Underweight")
+        elif bmi < 25:
+            print("Category: Normal weight")
+        elif bmi < 30:
+            print("Category: Overweight")
+        else:
+            
+            print("Category: Obese")
+
+except ValueError:
+    print("Please enter numbers only.")
+
+print("\nThank you for using BMI Calculator!")
